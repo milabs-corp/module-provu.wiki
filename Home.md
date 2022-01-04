@@ -10,6 +10,8 @@ Magento 2.x
 * [Instruções para Instalação](https://github.com/milabs-corp/module-provu/wiki/Instala%C3%A7%C3%A3o-Composer)
 
 ## Configuração
-* Siga os passos descrito na pagina de configuração do modulo
+* Acesse o painel de configuração e configure seu modulo
+
+* [Caminho para configuração do modulo](https://github.com/milabs-corp/module-provu/wiki/Caminho-para-configura%C3%A7%C3%A3o)
 
 * [Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
