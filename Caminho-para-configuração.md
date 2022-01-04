@@ -25,3 +25,5 @@ Digite seu usuário e senha para ter acesso a administração.
 6. No Menu de Forma de Pagamento devera exibir todas as formas habilitadas procure por **Boleto Parcelado Provu**
 
 ![Forma de Pagamento magento2 Boleto Parcelado Provu](https://lh3.googleusercontent.com/pw/AM-JKLXep1s8KwoQZkl7zBkLO5tWIjv5ljy8csI6ZcwOBdiFIQbwl0kXaSNaIJCC9QTpU5kHiu7FY8ZbSDQQdjf6rn0qhmzIaK8D7ZG2bU2RTrIMiPQ4NYGISbmSEnbbNH3_hk3iyz-NR6AKgjs4N53iXsGi=w1270-h481-no)
+
+[Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
