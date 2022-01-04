@@ -11,5 +11,5 @@ Magento 2.x
 
 ## Configuração
 * Siga os passos descrito na pagina de configuração do modulo
-* [Caminho para Configuração]()
+
 * [Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
