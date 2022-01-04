@@ -4,7 +4,7 @@
 
 ![Painel de login para administração do magento2](https://lh3.googleusercontent.com/pw/AM-JKLVHl70Kanjm9FQQlw4Rgy8aGAinLzoRv5xnGsdle4QcDg_tbtvW6ibXkXH8RrqJMispKc8qRG9zB-hvVI64wFTO0e-TtdDV4pGV3_KG7DEv3i6eof-w7isdKdeDCjtxgSVqhGTLXiN_rOBP1U8qMiU=w519-h611-no)
 
-Digitando seu usuário e senha terá acesso a administração.
+Digite seu usuário e senha para ter acesso a administração.
 
 2. No menu vertical na lateral esquerda acesse **Lojas**
 
