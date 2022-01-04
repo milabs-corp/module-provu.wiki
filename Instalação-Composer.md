@@ -38,3 +38,4 @@
 ![Exemplo do comando de limpeza de cache](https://lh3.googleusercontent.com/pw/AM-JKLXdWgFAyYs-Hk2A5IKXkmyLwudY3jNQcLQbucosDnktRgVhpJ_mtW21WLeoVMeqelm2W0HxzoS1USZdWRo2W1eU1lxltaYanoYz9gMTY1LzVPI66Bjl9s0zGrWTP_4K8V_W5tt_IupjaqlaKltRO_k=w806-h320-no)
 
 ### Instalação Finalizada! Configure seu modulo na administração do Magento2.
+[Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
