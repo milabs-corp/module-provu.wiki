@@ -5,4 +5,4 @@ Modulo magento2 para pagamento via boleto parcelado Provu.
 Magento 2.x
 
 ## Instalação via Composer
-[Instruções para Instalação](https://github.com/milabs-corp/module-provu/wiki/Instala%C3%A7%C3%A3o)
+[Instruções para Instalação](https://github.com/milabs-corp/module-provu/wiki/Instala%C3%A7%C3%A3o-Composer)
