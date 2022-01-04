@@ -4,10 +4,4 @@ Modulo magento2 para pagamento via boleto parcelado Provu.
 ## Requesitos
 Magento 2.x
 
-## Instalação via composer
-* Para realizar a instalação do modulo será necessário acesso ao CLI do magento2.
-* Os comando a seguir deveram ser digitados na pasta raiz do projeto Magento 2.x
-
-1. Exemplo Shell Magento2
-
-![Exemplo terminal CLI magento2](https://lh3.googleusercontent.com/xzDJDDUv5CqHHWns7Ce-erXS7KzgDinRKXEpZGB0_LuK9xZnSylh6bV32S5BF5_GthS2ELod-2n89KSLA9-WOTTK7XsXXPWNqOkItZNdWF8x0KL9tjVZz23wKp_X4DliMj1TTx-UbJzpWR_eWcKa2Niqkr6qfe5Ri4R_uj4vh3LMhalHZFKXxDAaFOlLpZ_H_BmcBpAvzaDEL36-EpavzJVnil1qFN2Mkjpkcm0UM5yz85776tDRKZKVsYhqZVWUhUPJm5ua8FC13qBO0JO8iF-BtDTmhtI9Xav1bnZGMbbLnsCX-2Gx_Nw38te_EpCCFGUgKZHSPff5UcLHSmdOTBohl5MrxcG3wOdgvwQM8RuI_OaR1eUGeYVIu6ghOmqzVh4y7TMdB-iKFf6TKGakiHE4IDsbDfDHhIqElU0q64YNQE85FT3Atql2JF33U8qWyFr0OOTYEGNwdvkCCMMG2Y_0wQbDhlfsn9UaR1Wkzw9sv4pb5xxbjJR3axiFuqacQGjxfvWruaoCC2ZeeObAXjBtheYAfO9nJhS7oCCwWhQ7E6vcI-hb7zAtRd9Cz2GHgfYUuHwDMz80NoUvwqSETN3Xr9GzdWC6Kxy7nx1d_B05gXATTClSYR_Fd3R9o11k_0XxJhdk5257jmElWU9nkLxYBaq9u1R0tTVU6TzAiwIp9Q289LoxYRAenmWfpWeAol0-agFaUZCoD2uiLDMWPSc=w645-h131-no?authuser=0)
+## Instalação via Composer
