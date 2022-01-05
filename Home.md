@@ -15,3 +15,7 @@ Magento 2.x
 * [Caminho para configuração do modulo](https://github.com/milabs-corp/module-provu/wiki/Caminho-para-configura%C3%A7%C3%A3o)
 
 * [Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
+
+## Usabilidade 
+* Descrevemos nessa pagina como usar esse modulo
+
