@@ -17,6 +17,6 @@ Magento 2.x
 * [Configuração do Modulo](https://github.com/milabs-corp/module-provu/wiki/Configur%C3%A7%C3%A3o-do-Modulo)
 
 ## Usabilidade 
-* Descrevemos nessa pagina como usar esse modulo
+* Descrevemos nessa pagina como usar o modulo
 
 * [Usabilidade do Modulo](https://github.com/milabs-corp/module-provu/wiki/Usabilidade)
