@@ -19,3 +19,4 @@ Magento 2.x
 ## Usabilidade 
 * Descrevemos nessa pagina como usar esse modulo
 
+* [Usabilidade do Modulo](https://github.com/milabs-corp/module-provu/wiki/Usabilidade)
