@@ -3,7 +3,7 @@
 ***
 1. No momento da finalização da compra no Magento 2 
 * Com o modulo instalado, habilitado e configurado.
-* Devera haver a opção em **Método de Pagamento** com o nome que foi configurado nas configurações.
+* Haverá a opção em **Método de Pagamento** com o nome que foi configurado.
 
 ![amostra de imagem dos Metodos de Pagamneto](https://lh3.googleusercontent.com/pw/AM-JKLW0w58mrk0R9FXklpCheAwEcNnAFgm4byyAUTNjbPvnzcojEKZgqZHMOzcON6uk1y6FT1qBUx_tzjKtiCV8dnUqtEeXJrOcPUCNbZ_HhufXXPHiyUnv24CaSyNe8MKWXVfm-6NtrViTHk2JlWZLK_lN=w759-h264-no)
 
